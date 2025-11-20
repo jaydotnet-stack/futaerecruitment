@@ -1,0 +1,1 @@
+<script src="<?php echo base_url().'assets/plugins/userscript/sitemanager.js'; ?>" type="text/javascript"></script>

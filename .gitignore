@@ -1,0 +1,11 @@
+system/
+vendor/
+application/cache/
+application/logs/
+application/config/config.php
+application/config/database.php
+.env
+*.log
+.idea/
+*.bak
+

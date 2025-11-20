@@ -1,0 +1,17 @@
+Views
+
+application\views\sitemanager\applicationformoralresult.php
+
+application\views\sitemanager\acadapplicationformoralresult.php
+
+application\views\sitemanager\finalizedapplicants.php
+
+Controller
+application\controllers\utitlities.php
+application\controllers\sitemanager.php
+
+Models
+application\models\sitemanagermodel.php
+
+JS
+assets\plugins\userscript\sitemanager.js
